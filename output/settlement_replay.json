@@ -1,0 +1,62 @@
+{
+ "replica_exact": "34/34",
+ "paid_meta": {
+  "fixed_epoch_reward_ngonka": 276400893140823,
+  "total_full_weight": 390949,
+  "p0_permille": 100,
+  "downtime_skipped": false,
+  "power_cap": null,
+  "distributed_ngonka": 184911574644307,
+  "governance_ngonka": 91489318496516
+ },
+ "corrected_meta": {
+  "fixed_epoch_reward_ngonka": 276400893140823,
+  "total_full_weight": 390949,
+  "p0_permille": 100,
+  "downtime_skipped": false,
+  "power_cap": null,
+  "distributed_ngonka": 220974931138939,
+  "governance_ngonka": 55425962001884
+ },
+ "restored": [
+  "gonka1l6emtgat9xn9yr8q9lcg2ph6qkqgnkdg8xwa3d"
+ ],
+ "losses": [
+  {
+   "address": "gonka1l6emtgat9xn9yr8q9lcg2ph6qkqgnkdg8xwa3d",
+   "paid_ngonka": 0,
+   "corrected_ngonka": 27869227972748,
+   "loss_ngonka": 27869227972748,
+   "excluded_on_chain": true
+  },
+  {
+   "address": "gonka1kzq2efqktcu47dzxmlhaxlkut5uue46wagdjyp",
+   "paid_ngonka": 11768719877073,
+   "corrected_ngonka": 15513698201527,
+   "loss_ngonka": 3744978324454,
+   "excluded_on_chain": false
+  },
+  {
+   "address": "gonka16dgkvx7mh609ntkzknckwaskgq9lcdp86j0skk",
+   "paid_ngonka": 41027202599218,
+   "corrected_ngonka": 42963675249903,
+   "loss_ngonka": 1936472650685,
+   "excluded_on_chain": false
+  },
+  {
+   "address": "gonka1kvmerzu64094dt9t62ea0cp75larh39ulzldum",
+   "paid_ngonka": 46256880655851,
+   "corrected_ngonka": 48100029323371,
+   "loss_ngonka": 1843148667520,
+   "excluded_on_chain": false
+  },
+  {
+   "address": "gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p",
+   "paid_ngonka": 3460057375850,
+   "corrected_ngonka": 4129586255075,
+   "loss_ngonka": 669528879225,
+   "excluded_on_chain": false
+  }
+ ],
+ "total_loss_ngonka": 36063356494632
+}

@@ -1,0 +1,319 @@
+{
+ "328_chain": {
+  "rounds": [
+   {
+    "round": "328_5062570",
+    "kimi_submissions": 7,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 410712,
+    "threshold": 338290
+   },
+   {
+    "round": "328_5063537",
+    "kimi_submissions": 7,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 410712,
+    "threshold": 300038
+   },
+   {
+    "round": "328_5064114",
+    "kimi_submissions": 6,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 410712,
+    "threshold": 299840
+   },
+   {
+    "round": "328_5067996",
+    "kimi_submissions": 7,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 410712,
+    "threshold": 299840
+   }
+  ],
+  "final_confirmation_weight": {
+   "gonka10mmdjau4dnj8krs7sh7t7635ttnmq9u3vqgz09": 3999,
+   "gonka133xdfvcyj2ccv38jrl0qjp970u9lz5plptfwuh": 16735,
+   "gonka1346p2h8dn4kp98c5e93k5q64g0h7vxjxnd55fh": 671,
+   "gonka15p7s7w2hx0y8095lddd4ummm2y0kwpwljk00aq": 3369,
+   "gonka1gyk0aahvr3qeju4zx0nplfreej6cy4jjk8svc5": 722,
+   "gonka1hwvel7n3zuk6wruefuzc356l9myske9stckwnz": 26062,
+   "gonka1kvmerzu64094dt9t62ea0cp75larh39ulzldum": 67248,
+   "gonka1l6emtgat9xn9yr8q9lcg2ph6qkqgnkdg8xwa3d": 38616,
+   "gonka1m58jds005cttwq2vt0p7yk6vy2aqg254cqqppf": 1090,
+   "gonka1s9tqdht34yrdvcstyytmqzaqqup2ms7jjy9589": 32497,
+   "gonka1tja3g2da45efhe2p83gk3whtussmgmtsdlgprt": 29696,
+   "gonka1vjz8csqsr0ph0lv0yylc4auypnzrld7y6l2feu": 1169,
+   "gonka1zktn8j65wlys8a8e38hqhf4y3x6m4x04zskkrx": 7620,
+   "gonka1007n977a7uda3pd9m6hftw8xcql0tc20m96myu": 2111,
+   "gonka10thh6z0wvq9c05j4z3f9qtpxxedruqn5ae350k": 0,
+   "gonka168rtjfkszuhcggg4dfyse4yh7xn9zwfglnkns2": 601,
+   "gonka16dgkvx7mh609ntkzknckwaskgq9lcdp86j0skk": 60884,
+   "gonka1a3pkge3g33v3zdkq7qmycpjwpulms6ejt8z00f": 533,
+   "gonka1avqx987zq7q9alr9f9grtcprescgzq0wtr7fue": 0,
+   "gonka1aw77zuy536tufqd56zfq6ev3234u5ftty0zkte": 0,
+   "gonka1d694r00czmq75txghwjcuk07lxvc8d4ekgsha0": 620,
+   "gonka1d7p03cu2y2yt3vytq9wlfm6tlz0lfhlgv9h82p": 695,
+   "gonka1dkl4mah5erqggvhqkpc8j3qs5tyuetgdy552cp": 1289,
+   "gonka1gvrrhjmy4w4mayvs2s5l23edj8ertcmtd2v4zr": 62309,
+   "gonka1keng5s9hjp6wcn3r6m5u4ag6sz9rfaslr7847e": 2881,
+   "gonka1kx9mca3xm8u8ypzfuhmxey66u0ufxhs7nm6wc5": 5198,
+   "gonka1kzq2efqktcu47dzxmlhaxlkut5uue46wagdjyp": 22536,
+   "gonka1p2lhgng7tcqju7emk989s5fpdr7k2c3ek6h26m": 716,
+   "gonka1qu9mna5xlvlnw9455ygtjq92wuzkzm237w8l08": 2698,
+   "gonka1qwfrtz9c7kcrfkrrlne2pkcye74mj6ce33xdkl": 949,
+   "gonka1tlvg4kjx7ljd5thgd5fkgh39q6lu8cmxupktgg": 3095,
+   "gonka1w0ya47r0j80ytrrnflgslegppcdkt0eh093fes": 0,
+   "gonka1y2a9p56kv044327uycmqdexl7zs82fs5ryv5le": 1264,
+   "gonka1yal0ysgzc860zt3y8cds8656tnueusgymftvkw": 0,
+   "gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p": 5850,
+   "gonka1z6xwdunt3cxqmexjffez053m62le88g98tsj8s": 0
+  },
+  "below_alpha": {
+   "gonka10thh6z0wvq9c05j4z3f9qtpxxedruqn5ae350k": "328_5062570",
+   "gonka1aw77zuy536tufqd56zfq6ev3234u5ftty0zkte": "328_5062570",
+   "gonka1yal0ysgzc860zt3y8cds8656tnueusgymftvkw": "328_5062570",
+   "gonka1z6xwdunt3cxqmexjffez053m62le88g98tsj8s": "328_5062570",
+   "gonka1w0ya47r0j80ytrrnflgslegppcdkt0eh093fes": "328_5063537",
+   "gonka1avqx987zq7q9alr9f9grtcprescgzq0wtr7fue": "328_5067996"
+  },
+  "chain_values_checked": 288,
+  "chain_values_mismatched": 0
+ },
+ "328_fixed": {
+  "rounds": [
+   {
+    "round": "328_5062570",
+    "kimi_submissions": 7,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 410712,
+    "threshold": 338290
+   },
+   {
+    "round": "328_5063537",
+    "kimi_submissions": 7,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 410712,
+    "threshold": 300038
+   },
+   {
+    "round": "328_5064114",
+    "kimi_submissions": 6,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 410712,
+    "threshold": 299840
+   },
+   {
+    "round": "328_5067996",
+    "kimi_submissions": 7,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 410712,
+    "threshold": 299840
+   }
+  ],
+  "final_confirmation_weight": {
+   "gonka10mmdjau4dnj8krs7sh7t7635ttnmq9u3vqgz09": 3999,
+   "gonka133xdfvcyj2ccv38jrl0qjp970u9lz5plptfwuh": 16735,
+   "gonka1346p2h8dn4kp98c5e93k5q64g0h7vxjxnd55fh": 671,
+   "gonka15p7s7w2hx0y8095lddd4ummm2y0kwpwljk00aq": 3369,
+   "gonka1gyk0aahvr3qeju4zx0nplfreej6cy4jjk8svc5": 722,
+   "gonka1hwvel7n3zuk6wruefuzc356l9myske9stckwnz": 26062,
+   "gonka1kvmerzu64094dt9t62ea0cp75larh39ulzldum": 67248,
+   "gonka1l6emtgat9xn9yr8q9lcg2ph6qkqgnkdg8xwa3d": 38616,
+   "gonka1m58jds005cttwq2vt0p7yk6vy2aqg254cqqppf": 1090,
+   "gonka1s9tqdht34yrdvcstyytmqzaqqup2ms7jjy9589": 32497,
+   "gonka1tja3g2da45efhe2p83gk3whtussmgmtsdlgprt": 29696,
+   "gonka1vjz8csqsr0ph0lv0yylc4auypnzrld7y6l2feu": 1169,
+   "gonka1zktn8j65wlys8a8e38hqhf4y3x6m4x04zskkrx": 7620,
+   "gonka1007n977a7uda3pd9m6hftw8xcql0tc20m96myu": 2111,
+   "gonka10thh6z0wvq9c05j4z3f9qtpxxedruqn5ae350k": 0,
+   "gonka168rtjfkszuhcggg4dfyse4yh7xn9zwfglnkns2": 601,
+   "gonka16dgkvx7mh609ntkzknckwaskgq9lcdp86j0skk": 60884,
+   "gonka1a3pkge3g33v3zdkq7qmycpjwpulms6ejt8z00f": 533,
+   "gonka1avqx987zq7q9alr9f9grtcprescgzq0wtr7fue": 0,
+   "gonka1aw77zuy536tufqd56zfq6ev3234u5ftty0zkte": 0,
+   "gonka1d694r00czmq75txghwjcuk07lxvc8d4ekgsha0": 620,
+   "gonka1d7p03cu2y2yt3vytq9wlfm6tlz0lfhlgv9h82p": 695,
+   "gonka1dkl4mah5erqggvhqkpc8j3qs5tyuetgdy552cp": 1289,
+   "gonka1gvrrhjmy4w4mayvs2s5l23edj8ertcmtd2v4zr": 62309,
+   "gonka1keng5s9hjp6wcn3r6m5u4ag6sz9rfaslr7847e": 2881,
+   "gonka1kx9mca3xm8u8ypzfuhmxey66u0ufxhs7nm6wc5": 5198,
+   "gonka1kzq2efqktcu47dzxmlhaxlkut5uue46wagdjyp": 22536,
+   "gonka1p2lhgng7tcqju7emk989s5fpdr7k2c3ek6h26m": 716,
+   "gonka1qu9mna5xlvlnw9455ygtjq92wuzkzm237w8l08": 2698,
+   "gonka1qwfrtz9c7kcrfkrrlne2pkcye74mj6ce33xdkl": 949,
+   "gonka1tlvg4kjx7ljd5thgd5fkgh39q6lu8cmxupktgg": 3095,
+   "gonka1w0ya47r0j80ytrrnflgslegppcdkt0eh093fes": 0,
+   "gonka1y2a9p56kv044327uycmqdexl7zs82fs5ryv5le": 1264,
+   "gonka1yal0ysgzc860zt3y8cds8656tnueusgymftvkw": 0,
+   "gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p": 5850,
+   "gonka1z6xwdunt3cxqmexjffez053m62le88g98tsj8s": 0
+  },
+  "below_alpha": {
+   "gonka10thh6z0wvq9c05j4z3f9qtpxxedruqn5ae350k": "328_5062570",
+   "gonka1aw77zuy536tufqd56zfq6ev3234u5ftty0zkte": "328_5062570",
+   "gonka1yal0ysgzc860zt3y8cds8656tnueusgymftvkw": "328_5062570",
+   "gonka1z6xwdunt3cxqmexjffez053m62le88g98tsj8s": "328_5062570",
+   "gonka1w0ya47r0j80ytrrnflgslegppcdkt0eh093fes": "328_5063537",
+   "gonka1avqx987zq7q9alr9f9grtcprescgzq0wtr7fue": "328_5067996"
+  },
+  "chain_values_checked": null,
+  "chain_values_mismatched": null
+ },
+ "329_chain": {
+  "rounds": [
+   {
+    "round": "329_5075870",
+    "kimi_submissions": 7,
+    "kimi_rejected": 7,
+    "kimi_voting_power": 190244,
+    "threshold": 260632
+   },
+   {
+    "round": "329_5083949",
+    "kimi_submissions": 6,
+    "kimi_rejected": 6,
+    "kimi_voting_power": 150825,
+    "threshold": 188288
+   },
+   {
+    "round": "329_5084706",
+    "kimi_submissions": 6,
+    "kimi_rejected": 6,
+    "kimi_voting_power": 150825,
+    "threshold": 188288
+   },
+   {
+    "round": "329_5086431",
+    "kimi_submissions": 6,
+    "kimi_rejected": 6,
+    "kimi_voting_power": 150825,
+    "threshold": 187919
+   }
+  ],
+  "final_confirmation_weight": {
+   "gonka1007n977a7uda3pd9m6hftw8xcql0tc20m96myu": 2106,
+   "gonka10mmdjau4dnj8krs7sh7t7635ttnmq9u3vqgz09": 3956,
+   "gonka1346p2h8dn4kp98c5e93k5q64g0h7vxjxnd55fh": 424,
+   "gonka1gyk0aahvr3qeju4zx0nplfreej6cy4jjk8svc5": 699,
+   "gonka1kvmerzu64094dt9t62ea0cp75larh39ulzldum": 65427,
+   "gonka1kzq2efqktcu47dzxmlhaxlkut5uue46wagdjyp": 16646,
+   "gonka1m58jds005cttwq2vt0p7yk6vy2aqg254cqqppf": 1116,
+   "gonka1qu9mna5xlvlnw9455ygtjq92wuzkzm237w8l08": 2726,
+   "gonka1qwfrtz9c7kcrfkrrlne2pkcye74mj6ce33xdkl": 933,
+   "gonka1tja3g2da45efhe2p83gk3whtussmgmtsdlgprt": 29714,
+   "gonka1tlvg4kjx7ljd5thgd5fkgh39q6lu8cmxupktgg": 3492,
+   "gonka1vjz8csqsr0ph0lv0yylc4auypnzrld7y6l2feu": 1203,
+   "gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p": 4821,
+   "gonka1zktn8j65wlys8a8e38hqhf4y3x6m4x04zskkrx": 9027,
+   "gonka133xdfvcyj2ccv38jrl0qjp970u9lz5plptfwuh": 16409,
+   "gonka15p7s7w2hx0y8095lddd4ummm2y0kwpwljk00aq": 3336,
+   "gonka168rtjfkszuhcggg4dfyse4yh7xn9zwfglnkns2": 634,
+   "gonka16dgkvx7mh609ntkzknckwaskgq9lcdp86j0skk": 58030,
+   "gonka1a3pkge3g33v3zdkq7qmycpjwpulms6ejt8z00f": 537,
+   "gonka1avqx987zq7q9alr9f9grtcprescgzq0wtr7fue": 283,
+   "gonka1aw77zuy536tufqd56zfq6ev3234u5ftty0zkte": 0,
+   "gonka1d694r00czmq75txghwjcuk07lxvc8d4ekgsha0": 0,
+   "gonka1d7p03cu2y2yt3vytq9wlfm6tlz0lfhlgv9h82p": 690,
+   "gonka1dkl4mah5erqggvhqkpc8j3qs5tyuetgdy552cp": 1301,
+   "gonka1hwvel7n3zuk6wruefuzc356l9myske9stckwnz": 26217,
+   "gonka1keng5s9hjp6wcn3r6m5u4ag6sz9rfaslr7847e": 1389,
+   "gonka1kuzzqujxd9sf4w9pf2hqxayke5p4ptu8wpayyn": 0,
+   "gonka1l6emtgat9xn9yr8q9lcg2ph6qkqgnkdg8xwa3d": 7656,
+   "gonka1p2lhgng7tcqju7emk989s5fpdr7k2c3ek6h26m": 716,
+   "gonka1s9tqdht34yrdvcstyytmqzaqqup2ms7jjy9589": 32018,
+   "gonka1w0ya47r0j80ytrrnflgslegppcdkt0eh093fes": 175,
+   "gonka1y2a9p56kv044327uycmqdexl7zs82fs5ryv5le": 1230,
+   "gonka1yal0ysgzc860zt3y8cds8656tnueusgymftvkw": 0,
+   "gonka1z6xwdunt3cxqmexjffez053m62le88g98tsj8s": 0
+  },
+  "below_alpha": {
+   "gonka1aw77zuy536tufqd56zfq6ev3234u5ftty0zkte": "329_5075870",
+   "gonka1kuzzqujxd9sf4w9pf2hqxayke5p4ptu8wpayyn": "329_5075870",
+   "gonka1l6emtgat9xn9yr8q9lcg2ph6qkqgnkdg8xwa3d": "329_5075870",
+   "gonka1yal0ysgzc860zt3y8cds8656tnueusgymftvkw": "329_5075870",
+   "gonka1z6xwdunt3cxqmexjffez053m62le88g98tsj8s": "329_5075870",
+   "gonka1d694r00czmq75txghwjcuk07lxvc8d4ekgsha0": "329_5084706",
+   "gonka1keng5s9hjp6wcn3r6m5u4ag6sz9rfaslr7847e": "329_5086431"
+  },
+  "chain_values_checked": 272,
+  "chain_values_mismatched": 0
+ },
+ "329_fixed": {
+  "rounds": [
+   {
+    "round": "329_5075870",
+    "kimi_submissions": 7,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 190244,
+    "threshold": 260632
+   },
+   {
+    "round": "329_5083949",
+    "kimi_submissions": 6,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 150825,
+    "threshold": 188288
+   },
+   {
+    "round": "329_5084706",
+    "kimi_submissions": 6,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 150825,
+    "threshold": 188288
+   },
+   {
+    "round": "329_5086431",
+    "kimi_submissions": 6,
+    "kimi_rejected": 0,
+    "kimi_voting_power": 150825,
+    "threshold": 187919
+   }
+  ],
+  "final_confirmation_weight": {
+   "gonka1007n977a7uda3pd9m6hftw8xcql0tc20m96myu": 2106,
+   "gonka10mmdjau4dnj8krs7sh7t7635ttnmq9u3vqgz09": 3956,
+   "gonka1346p2h8dn4kp98c5e93k5q64g0h7vxjxnd55fh": 424,
+   "gonka1gyk0aahvr3qeju4zx0nplfreej6cy4jjk8svc5": 699,
+   "gonka1kvmerzu64094dt9t62ea0cp75larh39ulzldum": 68034,
+   "gonka1kzq2efqktcu47dzxmlhaxlkut5uue46wagdjyp": 21943,
+   "gonka1m58jds005cttwq2vt0p7yk6vy2aqg254cqqppf": 1116,
+   "gonka1qu9mna5xlvlnw9455ygtjq92wuzkzm237w8l08": 2726,
+   "gonka1qwfrtz9c7kcrfkrrlne2pkcye74mj6ce33xdkl": 933,
+   "gonka1tja3g2da45efhe2p83gk3whtussmgmtsdlgprt": 29714,
+   "gonka1tlvg4kjx7ljd5thgd5fkgh39q6lu8cmxupktgg": 3492,
+   "gonka1vjz8csqsr0ph0lv0yylc4auypnzrld7y6l2feu": 1203,
+   "gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p": 5754,
+   "gonka1zktn8j65wlys8a8e38hqhf4y3x6m4x04zskkrx": 9027,
+   "gonka133xdfvcyj2ccv38jrl0qjp970u9lz5plptfwuh": 16409,
+   "gonka15p7s7w2hx0y8095lddd4ummm2y0kwpwljk00aq": 3336,
+   "gonka168rtjfkszuhcggg4dfyse4yh7xn9zwfglnkns2": 634,
+   "gonka16dgkvx7mh609ntkzknckwaskgq9lcdp86j0skk": 60769,
+   "gonka1a3pkge3g33v3zdkq7qmycpjwpulms6ejt8z00f": 537,
+   "gonka1avqx987zq7q9alr9f9grtcprescgzq0wtr7fue": 283,
+   "gonka1aw77zuy536tufqd56zfq6ev3234u5ftty0zkte": 0,
+   "gonka1d694r00czmq75txghwjcuk07lxvc8d4ekgsha0": 0,
+   "gonka1d7p03cu2y2yt3vytq9wlfm6tlz0lfhlgv9h82p": 690,
+   "gonka1dkl4mah5erqggvhqkpc8j3qs5tyuetgdy552cp": 1301,
+   "gonka1hwvel7n3zuk6wruefuzc356l9myske9stckwnz": 26217,
+   "gonka1keng5s9hjp6wcn3r6m5u4ag6sz9rfaslr7847e": 1389,
+   "gonka1kuzzqujxd9sf4w9pf2hqxayke5p4ptu8wpayyn": 0,
+   "gonka1l6emtgat9xn9yr8q9lcg2ph6qkqgnkdg8xwa3d": 39419,
+   "gonka1p2lhgng7tcqju7emk989s5fpdr7k2c3ek6h26m": 716,
+   "gonka1s9tqdht34yrdvcstyytmqzaqqup2ms7jjy9589": 32018,
+   "gonka1w0ya47r0j80ytrrnflgslegppcdkt0eh093fes": 175,
+   "gonka1y2a9p56kv044327uycmqdexl7zs82fs5ryv5le": 1230,
+   "gonka1yal0ysgzc860zt3y8cds8656tnueusgymftvkw": 0,
+   "gonka1z6xwdunt3cxqmexjffez053m62le88g98tsj8s": 0
+  },
+  "below_alpha": {
+   "gonka1aw77zuy536tufqd56zfq6ev3234u5ftty0zkte": "329_5075870",
+   "gonka1kuzzqujxd9sf4w9pf2hqxayke5p4ptu8wpayyn": "329_5075870",
+   "gonka1yal0ysgzc860zt3y8cds8656tnueusgymftvkw": "329_5075870",
+   "gonka1z6xwdunt3cxqmexjffez053m62le88g98tsj8s": "329_5075870",
+   "gonka1d694r00czmq75txghwjcuk07lxvc8d4ekgsha0": "329_5084706",
+   "gonka1keng5s9hjp6wcn3r6m5u4ag6sz9rfaslr7847e": "329_5086431"
+  },
+  "chain_values_checked": null,
+  "chain_values_mismatched": null
+ }
+}
